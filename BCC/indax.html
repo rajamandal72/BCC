@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Switcher</title>
+    <style>
+        .box {
+            width: 50px;
+            height: 50px;
+            display: inline-block;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box" style="background-color: red;" onclick="changeBg('red')"></div>
+    <div class="box" style="background-color: orange;" onclick="changeBg('orange')"></div>
+    <div class="box" style="background-color: yellow;" onclick="changeBg('yellow')"></div>
+    <div class="box" style="background-color: green;" onclick="changeBg('green')"></div>
+    <div class="box" style="background-color: blue;" onclick="changeBg('blue')"></div>
+    <div class="box" style="background-color: indigo;" onclick="changeBg('indigo')"></div>
+    <div class="box" style="background-color: violet;" onclick="changeBg('violet')"></div>
+
+    <script>
+        function changeBg(color) {
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+
+</body>
+</html>
